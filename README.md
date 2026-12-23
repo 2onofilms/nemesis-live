@@ -6,7 +6,7 @@ Grafiche animate per OBS e dashboard per le dirette Call of Duty di Nemesis Espo
 
 1. Scarica [Nemesis-Live-Installa.exe](https://github.com/2onofilms/nemesis-live/releases/latest/download/Nemesis-Live-Installa.exe) e aprilo. Serve Windows 10 o 11 a 64 bit.
 2. Se Windows mostra un avviso, premi **Ulteriori informazioni** e poi **Esegui comunque**: compare perché il programma non ha una firma a pagamento.
-3. Il tutorial è dentro l'app: scheda **OBS e telefono**, pulsante **Tutorial**.
+3. Il tutorial è dentro l'app: scheda **Impostazioni**, pulsante **Tutorial**.
 
 ## Aggiornamenti
 
